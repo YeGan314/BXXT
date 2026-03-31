@@ -1,0 +1,19 @@
+module.exports = {
+  apps: [
+    {
+      name: 'bxt-expense-api',
+      cwd: 'D:/apps/bxt/api',
+      script: 'dist/index.js',
+      env: {
+        NODE_ENV: 'production',
+        PORT: 8080,
+        // Use a long random string, keep it secret.
+        APP_TOKEN: 'change-me-to-a-long-random-string',
+        // Example:
+        // DATABASE_URL: 'postgres://user:pass@127.0.0.1:5432/expenses'
+        DATABASE_URL: ''
+      }
+    }
+  ]
+};
+
